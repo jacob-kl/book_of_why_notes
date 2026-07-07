@@ -9,8 +9,8 @@ As I advance my career, causal inference and A/B testing have piqued my interest
 
 |Chapter|Title|Read Me|
 |---|---|---|
-|Intro|Mind over Data||
-|1|The Ladder of Causation||
+|Intro|Mind over Data|(chapters/00_mind_over_data.md)|
+|1|The Ladder of Causation|(chapters/01_ladder_of_causation.md)|
 |2|The Genesis of Causal Inference||
 |3|From Evidence to Causes||
 |4|Confounding and Deconfounding||
