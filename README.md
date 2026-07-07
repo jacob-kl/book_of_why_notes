@@ -1,7 +1,7 @@
 <div align='center'>
-</div>
 
 <h1>📚 The Book of Why Notes 📚<h1>
+</div>
 
 ## Notes from The Book of Why by Judea Pearl
 ---
