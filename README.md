@@ -3,7 +3,7 @@
 <h1>📚 The Book of Why Notes 📚<h1>
 </div>
 
-## Notes from The Book of Why by Judea Pearl
+## Notes from The Book of Why <br/>by Judea Pearl
 ---
 As I advance my career, causal inference and A/B testing have piqued my interest. As I dive in to learn more, this will help keep track of my notes
 
