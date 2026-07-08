@@ -7,7 +7,9 @@
 ---
 As I advance my career, causal inference and A/B testing have piqued my interest. As I dive in to learn more, this will help keep track of my notes
 ---
+<p>
 [<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBnUmvFTTCESTlSsMsL_eOZIcuwR6YRSsOZoGO0bdM8z1DeT6JQr-IuS0&s=10" alt="DoWhy"/>](https://github.com/py-why/dowhy)
+</p>
 
 📖 Chapters
 |Chapter|Title|Read Me|
