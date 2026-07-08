@@ -6,6 +6,8 @@
 ## Notes from The Book of Why <br/>by Judea Pearl and Dana Mackenzie
 ---
 As I advance my career, causal inference and A/B testing have piqued my interest. As I dive in to learn more, this will help keep track of my notes
+---
+[DoWhy repo](https://github.com/py-why/dowhy)
 
 📖 Chapters
 |Chapter|Title|Read Me|
